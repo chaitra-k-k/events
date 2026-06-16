@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Event Photography Pro</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#07111f;
+color:white;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.45);
+backdrop-filter:blur(12px);
+z-index:1000;
+}
+
+.logo{
+font-size:30px;
+font-weight:800;
+color:#fbbf24;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:30px;
+font-weight:500;
+transition:.4s;
+}
+
+nav a:hover{
+color:#22d3ee;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.55),
+rgba(0,0,0,.55)),
+url("https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1600&q=80");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:0 10%;
+}
+
+.hero-content{
+max-width:900px;
+animation:fadeUp 1.2s ease;
+}
+
+.hero h1{
+font-size:70px;
+margin-bottom:20px;
+color:#fbbf24;
+}
+
+.hero p{
+font-size:22px;
+line-height:1.8;
+margin-bottom:35px;
+}
+
+.btn{
+display:inline-block;
+padding:16px 40px;
+background:#22d3ee;
+color:#07111f;
+font-weight:700;
+border-radius:50px;
+text-decoration:none;
+transition:.4s;
+}
+
+.btn:hover{
+transform:translateY(-6px);
+box-shadow:0 10px 30px rgba(34,211,238,.4);
+}
+
+/* SECTION */
+
+section{
+padding:100px 8%;
+}
+
+.section-title{
+font-size:50px;
+text-align:center;
+margin-bottom:60px;
+color:#fbbf24;
+}
+
+/* ABOUT */
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+box-shadow:0 15px 40px rgba(0,0,0,.4);
+}
+
+.about-text h2{
+font-size:45px;
+margin-bottom:20px;
+color:#22d3ee;
+}
+
+.about-text p{
+font-size:18px;
+line-height:1.9;
+color:#d6d6d6;
+}
+
+/* SERVICES */
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.service-card{
+background:#12233f;
+padding:35px;
+border-radius:20px;
+transition:.4s;
+}
+
+.service-card:hover{
+transform:translateY(-12px);
+box-shadow:0 10px 25px rgba(34,211,238,.2);
+}
+
+.service-card h3{
+color:#fbbf24;
+margin-bottom:15px;
+font-size:24px;
+}
+
+.service-card p{
+line-height:1.8;
+color:#ddd;
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(60px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:45px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+Event Photography Pro
+</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#packages">Packages</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>
+Capturing Events That Inspire
+</h1>
+
+<p>
+Professional event photography for conferences,
+corporate events, product launches, exhibitions,
+award ceremonies and commercial brands.
+</p>
+
+<a href="#contact" class="btn">
+Book Your Event
+</a>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1515169067868-5387ec356754?auto=format&fit=crop&w=900&q=80">
+
+<div class="about-text">
+
+<h2>About Our Studio</h2>
+
+<p>
+
+We specialize in premium event photography,
+corporate branding shoots, conference coverage
+and commercial campaigns.
+
+Our experienced photographers capture every
+important moment with cinematic quality and
+professional editing to help businesses showcase
+their success stories beautifully.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+
+<h2 class="section-title">
+Our Services
+</h2>
+
+<div class="services">
+
+<div class="service-card">
+<h3>Corporate Events</h3>
+<p>
+Conference coverage, business meetings,
+networking events and corporate celebrations.
+</p>
+</div>
+
+<div class="service-card">
+<h3>Commercial Shoots</h3>
+<p>
+Professional brand photography for products,
+advertising campaigns and marketing content.
+</p>
+</div>
+
+<div class="service-card">
+<h3>Award Functions</h3>
+<p>
+Capture every achievement, stage moment
+and audience interaction professionally.
+</p>
+</div>
+
+<div class="service-card">
+<h3>Product Launches</h3>
+<p>
+Premium launch event photography designed
+for social media and marketing promotions.
+</p>
+</div>
+
+</div>
+
+</section>
+<!-- GALLERY -->
+
+<section id="gallery">
+
+<h2 class="section-title">
+Event Showcase Gallery
+</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1540317580384-e5d43867caa6?auto=format&fit=crop&w=900&q=80">
+
+<img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=900&q=80">
+
+<img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=900&q=80">
+
+<img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80">
+
+<img src="https://images.unsplash.com/photo-1515169067868-5387ec356754?auto=format&fit=crop&w=900&q=80">
+
+<img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=900&q=80">
+
+</div>
+
+</section>
+
+<!-- CLIENT SHOWCASE -->
+
+<section>
+
+<h2 class="section-title">
+Trusted By Leading Brands
+</h2>
+
+<div class="clients">
+
+<div class="client-box">Tech Summit 2026</div>
+
+<div class="client-box">Future Business Expo</div>
+
+<div class="client-box">Digital Marketing Awards</div>
+
+<div class="client-box">Corporate Leadership Meet</div>
+
+</div>
+
+</section>
+
+<!-- STATS -->
+
+<section>
+
+<h2 class="section-title">
+Our Achievements
+</h2>
+
+<div class="stats">
+
+<div class="stat">
+<h3>500+</h3>
+<p>Events Covered</p>
+</div>
+
+<div class="stat">
+<h3>300+</h3>
+<p>Corporate Clients</p>
+</div>
+
+<div class="stat">
+<h3>50K+</h3>
+<p>Edited Photos</p>
+</div>
+
+<div class="stat">
+<h3>12</h3>
+<p>Industry Awards</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- PACKAGES -->
+
+<section id="packages">
+
+<h2 class="section-title">
+Photography Packages
+</h2>
+
+<div class="package-grid">
+
+<div class="package-card">
+
+<h3>Starter</h3>
+
+<ul>
+<li>4 Hours Coverage</li>
+<li>150 Edited Photos</li>
+<li>Online Gallery</li>
+<li>Basic Retouching</li>
+</ul>
+
+<h2>₹24,999</h2>
+
+<a href="#contact" class="btn">
+Book Now
+</a>
+
+</div>
+
+<div class="package-card premium">
+
+<h3>Professional</h3>
+
+<ul>
+<li>Full Day Coverage</li>
+<li>500 Edited Photos</li>
+<li>Premium Editing</li>
+<li>Highlight Reel</li>
+</ul>
+
+<h2>₹49,999</h2>
+
+<a href="#contact" class="btn">
+Book Now
+</a>
+
+</div>
+
+<div class="package-card">
+
+<h3>Enterprise</h3>
+
+<ul>
+<li>Multi-Day Coverage</li>
+<li>Unlimited Photos</li>
+<li>Drone Photography</li>
+<li>Cinematic Event Film</li>
+</ul>
+
+<h2>₹99,999</h2>
+
+<a href="#contact" class="btn">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+
+<section>
+
+<h2 class="section-title">
+Client Testimonials
+</h2>
+
+<div class="testimonials">
+
+<div class="testimonial">
+★★★★★
+<br><br>
+Excellent event coverage and professional editing.
+Our conference photos looked amazing.
+<br><br>
+<b>Rahul Sharma</b>
+</div>
+
+<div class="testimonial">
+★★★★★
+<br><br>
+Very creative team and quick delivery.
+Highly recommended for corporate events.
+<br><br>
+<b>Anita Verma</b>
+</div>
+
+<div class="testimonial">
+★★★★★
+<br><br>
+Outstanding photography quality and premium service.
+<br><br>
+<b>Business Summit Team</b>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2 class="section-title">
+Book Your Event
+</h2>
+
+<div class="contact-box">
+
+<form>
+
+<input type="text"
+placeholder="Your Name"
+required>
+
+<input type="email"
+placeholder="Email Address"
+required>
+
+<input type="tel"
+placeholder="Phone Number"
+required>
+
+<textarea rows="6"
+placeholder="Event Details"></textarea>
+
+<button type="submit">
+Send Enquiry
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h3>Event Photography Pro</h3>
+
+<p>
+Professional Corporate Event Photography
+Services Across India
+</p>
+
+<br>
+
+<p>
+© 2026 All Rights Reserved
+</p>
+
+</footer>
+
+<style>
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.gallery img{
+width:100%;
+height:280px;
+object-fit:cover;
+border-radius:20px;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* CLIENTS */
+
+.clients{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.client-box{
+background:#12233f;
+padding:40px;
+text-align:center;
+border-radius:20px;
+font-weight:600;
+}
+
+/* STATS */
+
+.stats{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.stat{
+background:#12233f;
+padding:40px;
+text-align:center;
+border-radius:20px;
+}
+
+.stat h3{
+font-size:45px;
+color:#22c55e;
+}
+
+/* PACKAGES */
+
+.package-grid{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.package-card{
+background:#12233f;
+padding:40px;
+border-radius:25px;
+text-align:center;
+}
+
+.package-card ul{
+list-style:none;
+margin:25px 0;
+}
+
+.package-card li{
+margin:12px 0;
+}
+
+.package-card h3{
+color:#fbbf24;
+font-size:30px;
+}
+
+.package-card h2{
+color:#22c55e;
+margin:20px 0;
+}
+
+.premium{
+border:3px solid #22d3ee;
+transform:scale(1.05);
+}
+
+/* TESTIMONIALS */
+
+.testimonials{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.testimonial{
+background:#12233f;
+padding:35px;
+border-radius:20px;
+line-height:1.8;
+}
+
+/* CONTACT */
+
+.contact-box{
+max-width:800px;
+margin:auto;
+background:#12233f;
+padding:40px;
+border-radius:25px;
+}
+
+.contact-box input,
+.contact-box textarea{
+width:100%;
+padding:15px;
+margin:10px 0;
+border:none;
+border-radius:12px;
+}
+
+.contact-box button{
+background:#22d3ee;
+color:#07111f;
+font-weight:bold;
+padding:15px 40px;
+border:none;
+border-radius:40px;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+background:#050b15;
+text-align:center;
+padding:50px 20px;
+margin-top:80px;
+}
+
+</style>
+
+<script>
+
+const observer =
+new IntersectionObserver(entries=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.style.opacity="1";
+entry.target.style.transform="translateY(0)";
+
+}
+
+});
+
+});
+
+document.querySelectorAll(
+'.service-card,.gallery img,.package-card,.testimonial,.stat'
+)
+
+.forEach(el=>{
+
+el.style.opacity="0";
+el.style.transform="translateY(60px)";
+el.style.transition="1s";
+
+observer.observe(el);
+
+});
+
+</script>
+
+</body>
+</html>
